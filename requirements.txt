@@ -1,0 +1,4 @@
+modrinth==0.1.5
+click==8.3.1
+minecraft-launcher-lib==8.0
+numerize
